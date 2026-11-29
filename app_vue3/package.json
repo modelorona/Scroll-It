@@ -20,7 +20,7 @@
   "devDependencies": {
     "@babel/types": "8.1.0",
     "@eslint/js": "^9.39.4",
-    "@types/node": "25.5.0",
+    "@types/node": "26.6.6",
     "@vitejs/plugin-vue": "6.0.5",
     "@vue/eslint-config-typescript": "14.9.0",
     "esbuild": "0.28.2",
