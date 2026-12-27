@@ -18,7 +18,7 @@
     "vuetify": "4.3.4"
   },
   "devDependencies": {
-    "@babel/types": "8.1.0",
+    "@babel/types": "8.1.8",
     "@eslint/js": "^9.39.4",
     "@types/node": "26.6.11",
     "@vitejs/plugin-vue": "6.0.5",
